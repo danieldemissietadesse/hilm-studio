@@ -7,7 +7,7 @@ export function seed() {
     [0, 'Mara', 'Should public libraries lend tools and equipment alongside books?', [64, 12, 8]],
     [0, 'Alex', 'Would you trade one parking space on your street for a community garden?', [37, 11, 19]],
     [0, 'Ali', 'Should cities trial a car-free day every month?', [48, 20, 21]],
-    [1, 'Ivy', 'Should empty classrooms be available as free evening study rooms?', [27, 4, 2]],
+    [1, 'Ivy', 'Should public libraries open empty meeting rooms for evening study?', [27, 4, 2]],
     [1, 'Jo', 'Should the dining hall publish its daily food waste?', [19, 10, 5]]
   ].map(([s, author, text, base], id) => ({id, sphere:spheres[s], author, text, base, votes:{}}))
 }
