@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hilm — Speak your mind</title><link rel="stylesheet" href="site.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><a class="brand" href="https://danieldemissie.com/work/"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="17"/><ellipse cx="20" cy="20" rx="9" ry="17" transform="rotate(35 20 20)"/><path d="M7 9q3 24 27 22"/></svg>Hilm</a>
+<div class="toolbar"><button id="theme" type="button">Dark mode</button><a href="https://github.com/danieldemissietadesse/hilm-studio">Source ↗</a></div></header>
+<main>
+<section class="intro"><div><small>01 &nbsp; / &nbsp; The live sphere</small><h1>Speak your mind.</h1>
+<p>Share an idea with a group. See how the room votes, then switch seats and see it from another side.</p></div><button class="solid" id="new">＋ &nbsp; Add idea</button></section>
+<section class="workspace">
+<nav><div class="control"><label for="person">Viewing as</label><select id="person"></select></div>
+<div class="control"><label for="sphere">Sphere</label><select id="sphere"></select></div>
+<div class="control"><label for="idea">Discussion</label><select id="idea"></select></div><button id="reset">Reset room ↺</button></nav>
+<article>
+<div class="meta"><span id="by"></span><span id="position"></span></div>
+<h2 id="prompt" tabindex="-1"></h2>
+<div class="choices" id="choices" aria-label="Vote"></div>
+<div id="status" role="status"></div>
+<div class="move"><button id="prev">← &nbsp; Previous</button><button id="next">Next idea &nbsp; →</button></div>
+</article>
+<aside><small>Room results</small><div class="viz"><svg id="ring" width="230" height="230" viewBox="0 0 230 230" aria-hidden="true"></svg><div><b id="total"></b><span>votes</span></div></div><div id="legend"></div></aside>
+</section>
+<section class="mine"><div><small>Your activity</small><h3 id="history"></h3></div><div id="list"></div></section>
+<footer><p>A browser reconstruction of the 2021 mobile project. The people and votes are fictional. This room resets when you reload.</p><a href="https://danieldemissie.com/work/">More projects ↗</a></footer>
+</main>
+<dialog id="dialog"><form id="form"><small id="scope"></small><h3>Add an idea</h3><label for="input">What should the room vote on?</label>
+<textarea id="input" placeholder="Should we…" maxlength="180" rows="4" required></textarea>
+<div id="error" role="alert"></div><div class="move"><button type="button" id="cancel">Cancel</button><button type="submit" class="solid">Post idea →</button></div></form></dialog>
+<script type="module" src="app.mjs"></script></body></html>
